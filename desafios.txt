@@ -1,0 +1,18 @@
+ DESAFIO 1 
+ crie um novo arquivo chamado frutas.txt e insira
+ dentro deles todas as frutas na lista de frutas
+
+ DESAFIO 2
+ imprima  na tela todas as linhas
+ que estao dentro do arquivo frutas.txt
+
+ DESAFIO 3
+ Sem apagar os dados que já estão dentro de frutas.txt, adicione as cores que estão
+ dentro da lista de cores ao arquivo frutas.txt
+
+ DESAFIO 4
+ Crie um novo arquivo chamado 'Top 5 linguagens.txt' e popule o arquivo. de forma
+ com que cada linguagem ocupe apenas uma linha.
+
+ BONUS
+
